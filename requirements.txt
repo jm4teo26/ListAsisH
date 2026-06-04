@@ -1,0 +1,19 @@
+# AsistQR - Dependencias del Proyecto
+# Instalar con: pip install -r requirements.txt
+
+# UI y Gráficos
+pillow>=9.0.0          # Procesamiento de imágenes (QR)
+
+# Códigos QR
+qrcode[pil]>=7.0       # Generación de códigos QR
+
+# Captura de cámara
+opencv-python>=4.5.0   # Lectura de QR con webcam (Windows optimizado)
+
+# Integración con servicios
+requests>=2.25.0       # API calls a Telegram
+
+# Notas:
+# - tkinter viene incluido con Python en Windows
+# - Para Linux: sudo apt-get install python3-tk
+# - Para macOS: se incluye con Python.org o Homebrew
